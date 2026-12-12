@@ -1,2 +1,51 @@
 # ShiftFlow
-A web-based system for automated employee shift scheduling.
+
+<div dir="rtl" align="right">
+
+## אודות הפרויקט
+
+ShiftFlow היא מערכת אינטרנטית לניהול ושיבוץ משמרות עובדים באופן אוטומטי, בהתאם לזמינות העובדים ולכללי השיבוץ.
+
+מטרת המערכת היא לחסוך זמן למנהלי משמרות, לייעל את תהליך השיבוץ ולשפר את האיזון בחלוקת המשמרות בין העובדים.
+
+## פרטי הפרויקט
+
+- **קורס:** שיטות פיתוח תוכנה
+- **שם הסטודנטית:** חלי מאדר
+- **אופן ביצוע:** עצמאי
+- **שלב נוכחי:** הגשת אמצע – אפיון ותכנון המערכת
+
+## מסמכי הפרויקט
+
+- [הצעת הפרויקט](docs/01-proposal.md)
+- [דרישות המערכת](docs/03-requirements.md)
+- [תכנון המערכת](docs/04-design.md)
+
+## תרשימי UML וממשק משתמש
+
+- [Use Case Diagram](docs%20/diagrams/use-case.png)
+- [Class Diagram](docs%20/diagrams/class-diagram.png)
+- [Sequence Diagram](docs%20/diagrams/sequence-diagram.png)
+- [UI Sketch](docs%20/diagrams/ui-sketch.png)
+
+## ניהול משימות
+
+- [Product Backlog](https://github.com/users/hellymadar/projects/1/views/1)
+
+## שימוש בבינה מלאכותית
+
+במהלך אפיון ותכנון הפרויקט נעשה שימוש ב-ChatGPT (GPT-6.2) לצורך סיוע בניסוח מסמכים, תכנון המערכת, הכנת תרשימים וארגון משימות הפיתוח.
+
+## סטטוס הפרויקט
+
+- [x] הצעת הפרויקט
+- [x] אפיון דרישות המערכת
+- [x] תכנון ארכיטקטורת המערכת
+- [x] הכנת תרשימי UML
+- [x] הכנת סקיצת ממשק משתמש
+- [x] יצירת Product Backlog
+- [ ] פיתוח המערכת
+- [ ] בדיקות המערכת
+- [ ] הגשה סופית
+
+</div>
