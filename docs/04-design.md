@@ -146,19 +146,19 @@
 
 התרשים מתאר את הפעולות שמבצעים העובדים ומנהל המשמרות במערכת.
 
-![Use Case Diagram](diagrams/use-case.png)
+![Use Case Diagram](../docs%20/diagrams/use-case.png)
 
 ### Class Diagram
 
 התרשים מתאר את המחלקות המרכזיות במערכת, המאפיינים, הפעולות והקשרים ביניהן.
 
-![Class Diagram](diagrams/class-diagram.png)
+![Class Diagram](../docs%20/diagrams/class-diagram.png)
 
 ### Sequence Diagram
 
 התרשים מתאר את רצף התקשורת בין רכיבי המערכת במהלך יצירת סידור משמרות אוטומטי.
 
-![Sequence Diagram](diagrams/sequence-diagram.png)
+![UI Sketch](../docs%20/diagrams/ui-sketch.png)
 
 ## 6. סקיצת ממשק המשתמש (UI Sketch)
 
