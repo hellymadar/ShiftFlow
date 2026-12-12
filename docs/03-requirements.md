@@ -85,4 +85,11 @@
 
 **תנאי סיום (Postcondition):** לאחר אישור המנהל, סידור העבודה נשמר במערכת וזמין לצפייה על ידי העובדים.
 
+## Product Backlog
+
+רשימת משימות הפיתוח וסדרי העדיפויות מנוהלים
+באמצעות GitHub Projects.
+
+[ShiftFlow - Product Backlog](https://github.com/users/hellymadar/projects/1/views/1)
+
 </div>
